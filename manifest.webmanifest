@@ -1,0 +1,13 @@
+{
+  "name": "Daily Word",
+  "short_name": "Daily Word",
+  "description": "Daily Bible reading plan, prayer requests, reminders and a Bible journal.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8f5ef",
+  "theme_color": "#2f5d62",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

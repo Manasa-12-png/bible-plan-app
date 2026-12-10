@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Daily Word</title>
+  <meta name="description" content="Daily Bible reading plan, prayer requests, reminders and a Bible journal.">
+  <meta name="theme-color" content="#2f5d62">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <h1>Daily Word</h1>
+    <span id="date" class="muted"></span>
+  </header>
+
+  <main id="view" tabindex="-1"></main>
+
+  <nav class="tabs" aria-label="Sections">
+    <button data-act="tab" data-tab="today">Today</button>
+    <button data-act="tab" data-tab="prayer">Prayer</button>
+    <button data-act="tab" data-tab="journal">Journal</button>
+    <button data-act="tab" data-tab="reminders">Reminders</button>
+    <button data-act="tab" data-tab="settings">Settings</button>
+  </nav>
+
+  <dialog id="dlg"></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <input type="file" id="importFile" accept="application/json,.json" hidden>
+
+  <script src="plan.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
